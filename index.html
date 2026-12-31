@@ -1,0 +1,1012 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learn ICT Hub — LMS by Gimhan Bhashitha</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 40 40%27 fill=%27none%27%3E%3Cdefs%3E%3ClinearGradient id=%27fg%27 x1=%270%27 y1=%270%27 x2=%2740%27 y2=%2740%27 gradientUnits=%27userSpaceOnUse%27%3E%3Cstop offset=%270%25%27 stop-color=%27%230ea5e9%27/%3E%3Cstop offset=%2755%25%27 stop-color=%27%234f46e5%27/%3E%3Cstop offset=%27100%25%27 stop-color=%27%2310b981%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width=%2740%27 height=%2740%27 rx=%2711%27 fill=%27url(%23fg)%27/%3E%3Cpath d=%27M20 13.5C17.5 11.8 13.8 11.4 10.5 12.2C9.8 12.4 9.5 13 9.5 13.7V26.8C9.5 27.6 10.2 28.2 11 28C14.1 27.2 17.6 27.6 20 29.2C22.4 27.6 25.9 27.2 29 28C29.8 28.2 30.5 27.6 30.5 26.8V13.7C30.5 13 30.2 12.4 29.5 12.2C26.2 11.4 22.5 11.8 20 13.5Z%27 stroke=%27white%27 stroke-width=%272.2%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27 fill=%27white%27 fill-opacity=%270.14%27/%3E%3Cpath d=%27M20 13.5V29.2%27 stroke=%27%23a7f3d0%27 stroke-width=%272%27 stroke-linecap=%27round%27/%3E%3C/svg%3E">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Ambient Liquid Aurora Backdrop -->
+  <div class="liquid-bg" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <!-- Top Liquid Glass Navigation -->
+  <header class="sticky top-0 z-30 glass-bar">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 gap-3">
+        <!-- Brand + Mobile Menu Trigger -->
+        <div class="flex items-center gap-2.5">
+          <button id="mobileMenuBtn" type="button" class="md:hidden p-2 rounded-2xl liquid-btn-ghost t-primary flex items-center justify-center" aria-label="Open menu">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="menu" class="lucide lucide-menu w-5 h-5"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg>
+          </button>
+          <button id="brandHomeBtn" type="button" class="flex items-center gap-2.5 text-left focus:outline-none">
+            <div class="w-10 h-10 rounded-2xl shadow-lg shadow-cyan-500/25 border border-white/35 overflow-hidden flex items-center justify-center shrink-0 relative">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" class="w-full h-full" fill="none" aria-hidden="true">
+                <defs>
+                  <linearGradient id="logoGradNav" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#0ea5e9"></stop>
+                    <stop offset="55%" stop-color="#4f46e5"></stop>
+                    <stop offset="100%" stop-color="#10b981"></stop>
+                  </linearGradient>
+                  <linearGradient id="logoShineNav" x1="2" y1="0" x2="28" y2="22" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#ffffff" stop-opacity="0.45"></stop>
+                    <stop offset="100%" stop-color="#ffffff" stop-opacity="0"></stop>
+                  </linearGradient>
+                </defs>
+                <rect width="40" height="40" fill="url(#logoGradNav)"></rect>
+                <path d="M0 0H40V16C28 21 12 13 0 21V0Z" fill="url(#logoShineNav)"></path>
+                <rect x="5" y="5" width="30" height="30" rx="8" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1.2"></rect>
+                <path d="M20 14C17.6 12.4 14 12 10.8 12.8C10.1 13 9.8 13.5 9.8 14.2V26.6C9.8 27.3 10.4 27.8 11.1 27.6C14.2 26.9 17.6 27.3 20 28.8C22.4 27.3 25.8 26.9 28.9 27.6C29.6 27.8 30.2 27.3 30.2 26.6V14.2C30.2 13.5 29.9 13 29.2 12.8C26 12 22.4 12.4 20 14Z" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="#ffffff" fill-opacity="0.14"></path>
+                <path d="M20 14V28.8" stroke="#a7f3d0" stroke-width="1.9" stroke-linecap="round"></path>
+                <path d="M13 17.2H16.8M13 20.8H16.8M23.2 17.2H27M23.2 20.8H27" stroke="#ffffff" stroke-opacity="0.85" stroke-width="1.5" stroke-linecap="round"></path>
+              </svg>
+            </div>
+            <div>
+              <div class="font-bold t-primary leading-tight text-base sm:text-lg tracking-tight">Learn ICT Hub</div>
+              <div id="headerGreetingSub" class="text-[11px] t-muted hidden sm:block">LMS by Gimhan Bhashitha</div>
+            </div>
+          </button>
+        </div>
+
+        <!-- Admin Save HTML Button (Always reachable across tabs) -->
+        <button id="headerSaveHtmlBtn" type="button" class="px-3 py-1.5 rounded-full bg-amber-500/90 hover:bg-amber-400 text-slate-950 border border-amber-300/60 text-xs font-bold transition flex items-center gap-1.5 shadow-md shrink-0" title="Save updated HTML with all added PDFs">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="save" class="lucide lucide-save w-3.5 h-3.5"><path d="M15.2 3a2 2 0 0 1 1.4.6l3.8 3.8a2 2 0 0 1 .6 1.4V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"></path><path d="M17 21v-7a1 1 0 0 0-1-1H8a1 1 0 0 0-1 1v7"></path><path d="M7 3v4a1 1 0 0 0 1 1h7"></path></svg>
+          <span class="hidden sm:inline">Save HTML</span>
+          <span class="sm:hidden">Save</span>
+          <span id="headerSaveBadge" class="px-1.5 py-0.5 rounded-full bg-slate-950/20 text-[10px] font-extrabold leading-none hidden">0</span>
+        </button>
+
+        <!-- Language Switcher (English / Sinhala) -->
+        <div class="flex items-center gap-0.5 glass-pill-group p-1 rounded-full shrink-0" role="group" aria-label="Language switcher">
+          <button type="button" id="langEnBtn" data-lang="en" class="lang-pill px-2.5 py-1.5 text-xs font-semibold rounded-full transition theme-pill-active">EN</button>
+          <button type="button" id="langSiBtn" data-lang="si" class="lang-pill px-2.5 py-1.5 text-xs font-semibold rounded-full transition t-secondary">සිං</button>
+        </div>
+
+        <!-- Dark / White Theme Switcher -->
+        <div class="flex items-center gap-1 glass-pill-group p-1 rounded-full shrink-0" role="group" aria-label="Theme switcher">
+          <button type="button" id="themeDarkBtn" data-theme="dark" class="theme-pill px-3 py-1.5 text-xs font-semibold rounded-full transition flex items-center gap-1.5 theme-pill-active">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="moon" class="lucide lucide-moon w-3.5 h-3.5"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg>
+            <span>Dark</span>
+          </button>
+          <button type="button" id="themeLightBtn" data-theme="light" class="theme-pill px-3 py-1.5 text-xs font-semibold rounded-full transition flex items-center gap-1.5 t-secondary">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="sun" class="lucide lucide-sun w-3.5 h-3.5"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></svg>
+            <span>White</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Main Section Tabs (Desktop; Mobile uses side drawer) -->
+      <nav class="hidden md:flex items-center gap-2 pb-3 overflow-x-auto" aria-label="Main sections">
+        <button type="button" data-tab="home" class="nav-tab flex items-center gap-2 px-4 py-2 rounded-full text-sm font-semibold whitespace-nowrap transition tab-active">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="layout-dashboard" class="lucide lucide-layout-dashboard w-4 h-4"><rect width="7" height="9" x="3" y="3" rx="1"></rect><rect width="7" height="5" x="14" y="3" rx="1"></rect><rect width="7" height="9" x="14" y="12" rx="1"></rect><rect width="7" height="5" x="3" y="16" rx="1"></rect></svg>
+          <span>Dashboard</span>
+        </button>
+        <button type="button" data-tab="papers" class="nav-tab flex items-center gap-2 px-4 py-2 rounded-full text-sm font-semibold hover:bg-sky-500/10 border border-transparent whitespace-nowrap transition t-secondary">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="file-text" class="lucide lucide-file-text w-4 h-4"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg>
+          <span>Past Papers</span>
+        </button>
+        <button type="button" data-tab="maps" class="nav-tab flex items-center gap-2 px-4 py-2 rounded-full text-sm font-semibold hover:bg-sky-500/10 border border-transparent whitespace-nowrap transition t-secondary">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="network" class="lucide lucide-network w-4 h-4"><rect x="16" y="16" width="6" height="6" rx="1"></rect><rect x="2" y="16" width="6" height="6" rx="1"></rect><rect x="9" y="2" width="6" height="6" rx="1"></rect><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"></path><path d="M12 12V8"></path></svg>
+          <span>Lesson Maps</span>
+        </button>
+        <button type="button" data-tab="notes" class="nav-tab flex items-center gap-2 px-4 py-2 rounded-full text-sm font-semibold hover:bg-sky-500/10 border border-transparent whitespace-nowrap transition t-secondary">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="book-open" class="lucide lucide-book-open w-4 h-4"><path d="M12 7v14"></path><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path></svg>
+          <span>Short Notes</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Mobile Side Navigation Drawer -->
+  <div id="mobileDrawerBackdrop" class="hidden fixed inset-0 z-40 bg-slate-950/60 backdrop-blur-sm md:hidden"></div>
+  <aside id="mobileDrawer" class="mobile-drawer fixed top-0 left-0 bottom-0 z-50 w-72 max-w-[82vw] glass-modal border-r b-divider p-5 flex flex-col justify-between md:hidden" aria-label="Mobile navigation">
+    <div class="space-y-5">
+      <div class="flex items-center justify-between gap-2 pb-4 border-b b-divider">
+        <div class="flex items-center gap-2.5">
+          <div class="w-9 h-9 rounded-2xl shadow-md shadow-cyan-500/20 border border-white/35 overflow-hidden flex items-center justify-center shrink-0">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" class="w-full h-full" fill="none" aria-hidden="true">
+                <defs>
+                  <linearGradient id="logoGradDrawer" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#0ea5e9"></stop>
+                    <stop offset="55%" stop-color="#4f46e5"></stop>
+                    <stop offset="100%" stop-color="#10b981"></stop>
+                  </linearGradient>
+                  <linearGradient id="logoShineDrawer" x1="2" y1="0" x2="28" y2="22" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#ffffff" stop-opacity="0.45"></stop>
+                    <stop offset="100%" stop-color="#ffffff" stop-opacity="0"></stop>
+                  </linearGradient>
+                </defs>
+                <rect width="40" height="40" fill="url(#logoGradDrawer)"></rect>
+                <path d="M0 0H40V16C28 21 12 13 0 21V0Z" fill="url(#logoShineDrawer)"></path>
+                <rect x="5" y="5" width="30" height="30" rx="8" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1.2"></rect>
+                <path d="M20 14C17.6 12.4 14 12 10.8 12.8C10.1 13 9.8 13.5 9.8 14.2V26.6C9.8 27.3 10.4 27.8 11.1 27.6C14.2 26.9 17.6 27.3 20 28.8C22.4 27.3 25.8 26.9 28.9 27.6C29.6 27.8 30.2 27.3 30.2 26.6V14.2C30.2 13.5 29.9 13 29.2 12.8C26 12 22.4 12.4 20 14Z" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="#ffffff" fill-opacity="0.14"></path>
+                <path d="M20 14V28.8" stroke="#a7f3d0" stroke-width="1.9" stroke-linecap="round"></path>
+                <path d="M13 17.2H16.8M13 20.8H16.8M23.2 17.2H27M23.2 20.8H27" stroke="#ffffff" stroke-opacity="0.85" stroke-width="1.5" stroke-linecap="round"></path>
+              </svg>
+          </div>
+          <div>
+            <div class="font-bold t-primary text-sm">Learn ICT Hub</div>
+            <div class="text-[11px] t-muted">LMS by Gimhan Bhashitha</div>
+          </div>
+        </div>
+        <button id="closeMobileDrawerBtn" type="button" class="p-1.5 rounded-full t-muted hover:t-primary hover:bg-sky-500/10" aria-label="Close menu">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="x" class="lucide lucide-x w-5 h-5"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
+        </button>
+      </div>
+
+      <!-- User Profile Card in Drawer -->
+      <div class="p-3.5 rounded-2xl glass-sub flex items-center justify-between gap-2">
+        <div class="flex items-center gap-2.5 min-w-0">
+          <div class="w-8 h-8 rounded-full glass-accent-chip flex items-center justify-center shrink-0">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="user" class="lucide lucide-user w-4 h-4"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+          </div>
+          <div class="min-w-0">
+            <div id="drawerUserRole" class="text-[10px] uppercase tracking-wider t-muted font-semibold">Admin Mode</div>
+            <div id="drawerUserName" class="text-sm font-bold t-primary truncate">admin00911</div>
+          </div>
+        </div>
+        <button id="drawerEditNameBtn" type="button" class="px-2.5 py-1 rounded-full liquid-btn-ghost text-[11px] font-semibold shrink-0">Edit</button>
+      </div>
+
+      <!-- Side Menu Links -->
+      <nav class="space-y-2" aria-label="Mobile side menu">
+        <button type="button" data-tab="home" class="nav-tab w-full flex items-center gap-3 px-4 py-3 rounded-2xl text-sm font-semibold transition tab-active">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="layout-dashboard" class="lucide lucide-layout-dashboard w-4 h-4"><rect width="7" height="9" x="3" y="3" rx="1"></rect><rect width="7" height="5" x="14" y="3" rx="1"></rect><rect width="7" height="9" x="14" y="12" rx="1"></rect><rect width="7" height="5" x="3" y="16" rx="1"></rect></svg>
+          <span>Dashboard</span>
+        </button>
+        <button type="button" data-tab="papers" class="nav-tab w-full flex items-center gap-3 px-4 py-3 rounded-2xl text-sm font-semibold hover:bg-sky-500/10 border border-transparent transition t-secondary">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="file-text" class="lucide lucide-file-text w-4 h-4"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg>
+          <span>Past Papers</span>
+        </button>
+        <button type="button" data-tab="maps" class="nav-tab w-full flex items-center gap-3 px-4 py-3 rounded-2xl text-sm font-semibold hover:bg-sky-500/10 border border-transparent transition t-secondary">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="network" class="lucide lucide-network w-4 h-4"><rect x="16" y="16" width="6" height="6" rx="1"></rect><rect x="2" y="16" width="6" height="6" rx="1"></rect><rect x="9" y="2" width="6" height="6" rx="1"></rect><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"></path><path d="M12 12V8"></path></svg>
+          <span>Lesson Maps</span>
+        </button>
+        <button type="button" data-tab="notes" class="nav-tab w-full flex items-center gap-3 px-4 py-3 rounded-2xl text-sm font-semibold hover:bg-sky-500/10 border border-transparent transition t-secondary">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="book-open" class="lucide lucide-book-open w-4 h-4"><path d="M12 7v14"></path><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path></svg>
+          <span>Short Notes</span>
+        </button>
+      </nav>
+    </div>
+
+    <div class="pt-4 border-t b-divider space-y-2.5">
+      <button id="drawerSaveHtmlBtn" type="button" class="w-full px-4 py-2.5 rounded-2xl bg-amber-500/90 hover:bg-amber-400 text-slate-950 border border-amber-300/60 text-xs font-bold transition flex items-center justify-center gap-2 shadow-md">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="save" class="lucide lucide-save w-4 h-4"><path d="M15.2 3a2 2 0 0 1 1.4.6l3.8 3.8a2 2 0 0 1 .6 1.4V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"></path><path d="M17 21v-7a1 1 0 0 0-1-1H8a1 1 0 0 0-1 1v7"></path><path d="M7 3v4a1 1 0 0 0 1 1h7"></path></svg>
+        <span>Save Updated HTML</span>
+        <span id="drawerSaveBadge" class="px-1.5 py-0.5 rounded-full bg-slate-950/20 text-[10px] font-extrabold leading-none hidden">0</span>
+      </button>
+      <div class="text-[11px] t-muted">
+        Tap any section to jump directly.
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6">
+
+    <!-- DASHBOARD SECTION -->
+    <section id="section-home" class="space-y-6">
+      <!-- Hero Banner -->
+      <div class="relative rounded-3xl overflow-hidden glass-panel scroll-reveal is-visible" style="">
+        <img src="assets/images/img-01.jpg" alt="A/L ICT Study Workspace" class="hero-img absolute inset-0 w-full h-full object-cover">
+        <div class="hero-overlay absolute inset-0"></div>
+        <div class="relative z-10 p-6 sm:p-8 min-h-[268px] flex flex-col justify-between gap-5">
+          <div class="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-4">
+          <div class="max-w-2xl">
+            <div class="flex flex-wrap items-center gap-2 mb-2">
+              <span class="hero-pill-welcome inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full backdrop-blur-md text-xs font-bold uppercase tracking-wider">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="sparkles" class="lucide lucide-sparkles w-3.5 h-3.5"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path><path d="M20 3v4"></path><path d="M22 5h-4"></path><path d="M4 17v2"></path><path d="M5 18H3"></path></svg>
+                <span data-i18n="welcomeBack">Welcome back</span>
+              </span>
+              <button id="editUserNameBtn" type="button" class="hero-pill-muted inline-flex items-center gap-1 px-3 py-1 rounded-full text-xs font-semibold transition" title="Change your name">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="pencil" class="lucide lucide-pencil w-3 h-3"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"></path><path d="m15 5 4 4"></path></svg>
+                <span data-i18n="changeName">Change Name</span>
+              </button>
+            </div>
+            <div id="heroPersonalGreeting" class="hero-greeting text-lg sm:text-xl font-bold mb-1 flex items-center gap-2">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="moon" class="lucide lucide-moon w-5 h-5 shrink-0"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg>
+          <span id="greetingText">Good Night, admin00911</span>
+        
+          <span class="ml-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-amber-500/20 text-amber-300 border border-amber-400/40 inline-flex items-center gap-1">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="shield-check" class="lucide lucide-shield-check w-3 h-3"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path><path d="m9 12 2 2 4-4"></path></svg>Admin Mode
+          </span>
+        </div>
+            <h1 class="hero-title text-2xl sm:text-3xl font-extrabold tracking-tight">
+              A/L ICT Past Papers, Lesson Maps &amp; Short Notes
+            </h1>
+            <p class="hero-desc text-sm sm:text-base mt-2 max-w-xl">
+              Practice A/L past paper MCQs and explore interactive unit lesson maps in one place.
+            </p>
+          </div>
+          <!-- Dashboard Real Analog + Digital Clock Widget -->
+          <div id="dashboardClockCard" class="dashboard-clock-card self-start lg:self-auto shrink-0 rounded-2xl px-4 py-3 backdrop-blur-xl min-w-[240px] sm:min-w-[260px] flex items-center gap-3.5">
+            <div class="analog-clock-face w-14 h-14 rounded-full flex items-center justify-center shrink-0 relative">
+              <svg viewBox="0 0 64 64" class="w-full h-full" aria-hidden="true">
+                <line x1="32" y1="5" x2="32" y2="10" class="analog-clock-tick" stroke-width="2" stroke-linecap="round"></line>
+                <line x1="32" y1="54" x2="32" y2="59" class="analog-clock-tick" stroke-width="2" stroke-linecap="round"></line>
+                <line x1="5" y1="32" x2="10" y2="32" class="analog-clock-tick" stroke-width="2" stroke-linecap="round"></line>
+                <line x1="54" y1="32" x2="59" y2="32" class="analog-clock-tick" stroke-width="2" stroke-linecap="round"></line>
+                <line id="clockHourHand" x1="32" y1="32" x2="32" y2="18" class="analog-clock-hand" stroke-width="2.6" stroke-linecap="round" transform="rotate(294.1333333333333 32 32)"></line>
+                <line id="clockMinHand" x1="32" y1="32" x2="32" y2="12" class="analog-clock-hand" stroke-width="2" stroke-linecap="round" transform="rotate(289.6 32 32)"></line>
+                <line id="clockSecHand" x1="32" y1="35" x2="32" y2="10" class="analog-clock-sec" stroke-width="1.3" stroke-linecap="round" transform="rotate(96 32 32)"></line>
+                <circle cx="32" cy="32" r="2.4" class="analog-clock-center"></circle>
+              </svg>
+            </div>
+            <div class="min-w-0 flex-1">
+              <div class="flex items-center justify-between gap-2 mb-1">
+                <span class="dashboard-clock-label inline-flex items-center gap-1 text-[10px] font-bold uppercase tracking-wider">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="clock" class="lucide lucide-clock w-3 h-3"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                  <span data-i18n="liveClock">Live Clock</span>
+                </span>
+                <span id="dashboardClockPeriod" class="dashboard-clock-period px-2 py-0.5 rounded-full text-[10px] font-bold tracking-wide">PM</span>
+              </div>
+              <div id="dashboardClockTime" class="dashboard-clock-time text-xl sm:text-2xl font-extrabold tracking-tight tabular-nums leading-none">09:48:16</div>
+              <div id="dashboardClockDate" class="dashboard-clock-date text-[11px] mt-1 font-medium truncate">Tue, Dec 8, 2026</div>
+            </div>
+          </div>
+          </div>
+          <div class="flex flex-wrap items-center gap-2.5">
+            <button id="heroPapersBtn" type="button" class="px-4 py-2.5 rounded-full liquid-btn text-sm font-semibold flex items-center gap-2">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="file-text" class="lucide lucide-file-text w-4 h-4"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg>
+              Browse Past Papers
+            </button>
+            <button id="heroMapsBtn" type="button" class="hero-sec-btn px-4 py-2.5 rounded-full backdrop-blur-md text-sm font-semibold flex items-center gap-2 transition">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="network" class="lucide lucide-network w-4 h-4"><rect x="16" y="16" width="6" height="6" rx="1"></rect><rect x="2" y="16" width="6" height="6" rx="1"></rect><rect x="9" y="2" width="6" height="6" rx="1"></rect><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"></path><path d="M12 12V8"></path></svg>
+              Open Lesson Maps
+            </button>
+            <button id="heroUploadBtn" type="button" class="hero-sec-btn px-4 py-2.5 rounded-full backdrop-blur-md text-sm font-semibold flex items-center gap-2 transition">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="upload" class="lucide lucide-upload w-4 h-4"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="17 8 12 3 7 8"></polyline><line x1="12" x2="12" y1="3" y2="15"></line></svg>
+              Add PDF / Image / Text
+            </button>
+            <button id="heroSaveHtmlBtn" type="button" class="px-4 py-2.5 rounded-full bg-amber-500/90 hover:bg-amber-400 text-slate-950 border border-amber-300/60 text-sm font-bold transition flex items-center gap-2 shadow-lg">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="save" class="lucide lucide-save w-4 h-4"><path d="M15.2 3a2 2 0 0 1 1.4.6l3.8 3.8a2 2 0 0 1 .6 1.4V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"></path><path d="M17 21v-7a1 1 0 0 0-1-1H8a1 1 0 0 0-1 1v7"></path><path d="M7 3v4a1 1 0 0 0 1 1h7"></path></svg>
+              Save HTML File
+            </button>
+            <button id="heroQuizBtn" type="button" class="px-4 py-2.5 rounded-full bg-emerald-500 hover:bg-emerald-400 text-white border border-emerald-300/50 text-sm font-bold transition flex items-center gap-2 shadow-lg">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="zap" class="lucide lucide-zap w-4 h-4"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"></path></svg>
+              Quick MCQ Quiz
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5 Category Cards with Matching Liquid Glass Images -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 scroll-reveal is-visible" style="">
+        <!-- Category 1: Past Papers -->
+        <button id="catPastPapersBtn" type="button" class="glass-card rounded-3xl overflow-hidden text-left group flex flex-col scroll-reveal is-visible" style="">
+          <div class="relative h-40 w-full overflow-hidden">
+            <img src="assets/images/img-02.jpg" alt="Past Papers" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent"></div>
+            <span id="catPapersBadge" class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-slate-950/60 backdrop-blur-md border border-white/25 text-white text-[11px] font-bold">15 Papers</span>
+          </div>
+          <div class="p-4 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-2">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="file-text" class="lucide lucide-file-text w-4 h-4 t-accent"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg>
+                <h3 class="font-bold t-primary text-base group-hover:t-accent transition">Past Papers</h3>
+              </div>
+              <p class="text-xs t-muted mt-1">Upload PDFs, images &amp; organize your A/L exam papers.</p>
+            </div>
+            <div class="mt-3 text-xs font-semibold t-accent flex items-center gap-1">Open Archive →</div>
+          </div>
+        </button>
+
+        <!-- Category 2: Lesson Maps -->
+        <button id="catLessonMapsBtn" type="button" class="glass-card rounded-3xl overflow-hidden text-left group flex flex-col scroll-reveal is-visible" style="">
+          <div class="relative h-40 w-full overflow-hidden">
+            <img src="assets/images/img-03.jpg" alt="Lesson Maps" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent"></div>
+            <span id="catMapsBadge" class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-slate-950/60 backdrop-blur-md border border-white/25 text-white text-[11px] font-bold">1 Map</span>
+          </div>
+          <div class="p-4 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-2">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="network" class="lucide lucide-network w-4 h-4 t-accent"><rect x="16" y="16" width="6" height="6" rx="1"></rect><rect x="2" y="16" width="6" height="6" rx="1"></rect><rect x="9" y="2" width="6" height="6" rx="1"></rect><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"></path><path d="M12 12V8"></path></svg>
+                <h3 class="font-bold t-primary text-base group-hover:t-accent transition">Lesson Maps</h3>
+              </div>
+              <p class="text-xs t-muted mt-1">Build visual mind maps for your A/L ICT units.</p>
+            </div>
+            <div class="mt-3 text-xs font-semibold t-accent flex items-center gap-1">Open Maps →</div>
+          </div>
+        </button>
+
+        <!-- Category 3: Quick MCQ Quiz -->
+        <button id="catQuickQuizBtn" type="button" class="glass-card rounded-3xl overflow-hidden text-left group flex flex-col scroll-reveal is-visible" style="">
+          <div class="relative h-40 w-full overflow-hidden">
+            <img src="assets/images/img-04.jpg" alt="Quick MCQ Quiz" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent"></div>
+            <span id="statQuizBest" class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-amber-500/85 backdrop-blur-md border border-white/30 text-white text-[11px] font-bold">Coming Soon</span>
+          </div>
+          <div class="p-4 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-2">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="zap" class="lucide lucide-zap w-4 h-4 text-emerald-500"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"></path></svg>
+                <h3 class="font-bold t-primary text-base group-hover:t-accent transition">Quick MCQ Quiz</h3>
+              </div>
+              <p class="text-xs t-muted mt-1">Test your A/L ICT knowledge with instant explanations.</p>
+            </div>
+            <div class="mt-3 text-xs font-semibold text-emerald-500 flex items-center gap-1">Start Quiz →</div>
+          </div>
+        </button>
+
+        <!-- Category 4: Short Notes -->
+        <button id="catShortNotesBtn" type="button" class="glass-card rounded-3xl overflow-hidden text-left group flex flex-col scroll-reveal is-visible" style="">
+          <div class="relative h-40 w-full overflow-hidden">
+            <img src="assets/images/img-05.jpg" alt="Short Notes" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent"></div>
+            <span id="catShortNotesBadge" class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-indigo-500/80 backdrop-blur-md border border-white/30 text-white text-[11px] font-bold">1 Note</span>
+          </div>
+          <div class="p-4 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-2">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="book-open" class="lucide lucide-book-open w-4 h-4 t-accent"><path d="M12 7v14"></path><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path></svg>
+                <h3 class="font-bold t-primary text-base group-hover:t-accent transition">Short Notes</h3>
+              </div>
+              <p class="text-xs t-muted mt-1">Create &amp; read quick revision sheets, formulas, and code.</p>
+            </div>
+            <div class="mt-3 text-xs font-semibold t-accent flex items-center gap-1">Open Notes →</div>
+          </div>
+        </button>
+
+        <!-- Category 5: Saved Notes -->
+        <button id="catSavedNotesBtn" type="button" class="glass-card rounded-3xl overflow-hidden text-left group flex flex-col scroll-reveal is-visible" style="">
+          <div class="relative h-40 w-full overflow-hidden">
+            <img src="assets/images/img-06.jpg" alt="Saved Notes" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent"></div>
+            <span id="catNotesBadge" class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-amber-500/80 backdrop-blur-md border border-white/30 text-white text-[11px] font-bold">0 Saved</span>
+          </div>
+          <div class="p-4 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-2">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="bookmark" class="lucide lucide-bookmark w-4 h-4 text-amber-500"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"></path></svg>
+                <h3 class="font-bold t-primary text-base group-hover:t-accent transition">Saved Notes</h3>
+              </div>
+              <p class="text-xs t-muted mt-1">Store text notes, diagrams, and PDF revision sheets.</p>
+            </div>
+            <div class="mt-3 text-xs font-semibold text-amber-500 flex items-center gap-1">View Notes →</div>
+          </div>
+        </button>
+      </div>
+
+      <!-- Saved Files & Notes in Dashboard -->
+      <div id="dashboardSavedPanel" class="glass-panel rounded-3xl p-5 sm:p-6 space-y-4 scroll-reveal is-visible" style="">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div class="flex items-center gap-2.5">
+            <div class="w-9 h-9 rounded-2xl bg-amber-500/20 border border-amber-400/35 text-amber-400 flex items-center justify-center shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="bookmark-check" class="lucide lucide-bookmark-check w-4 h-4"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2Z"></path><path d="m9 10 2 2 4-4"></path></svg>
+            </div>
+            <div>
+              <h2 class="text-base sm:text-lg font-bold t-primary">My Saved Files &amp; Notes</h2>
+              <p class="text-xs t-muted">PDFs, Past Papers, Lesson Maps &amp; Notes saved to your Dashboard.</p>
+            </div>
+          </div>
+          <span id="dashboardSavedCount" class="px-3 py-1 rounded-full glass-chip text-xs font-semibold self-start sm:self-auto">0 Saved</span>
+        </div>
+        <div id="studentSavedGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3.5"></div>
+      </div>
+    </section>
+
+    <!-- PAST PAPERS SECTION -->
+    <section id="section-papers" class="space-y-5 hidden">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 glass-panel papers-theme-panel p-5 rounded-3xl scroll-reveal is-visible" style="">
+        <div>
+          <h2 class="text-xl font-bold t-primary">A/L ICT Past Papers Archive</h2>
+          <p class="text-xs sm:text-sm t-secondary">Filter by year or medium. Open past paper PDFs or upload your own PDFs &amp; images.</p>
+        </div>
+        <div class="flex items-center gap-2 shrink-0">
+          <button id="openAddPaperModalBtn" type="button" class="px-4 py-2 rounded-full papers-theme-btn text-sm font-semibold flex items-center gap-1.5">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="plus" class="lucide lucide-plus w-4 h-4"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg>
+            Add Paper (PDF / Image)
+          </button>
+        </div>
+      </div>
+
+      <!-- Paper Filters -->
+      <div class="flex flex-wrap items-center gap-2.5 scroll-reveal is-visible" style="">
+        <select id="paperYearFilter" class="liquid-input px-3.5 py-2 text-sm rounded-full">
+          <option value="All">All Years</option>
+          <option value="2011">2011</option>
+          <option value="2012">2012</option>
+          <option value="2013">2013</option>
+          <option value="2014">2014</option>
+          <option value="2015">2015</option>
+          <option value="2016">2016</option>
+          <option value="2017">2017</option>
+          <option value="2018">2018</option>
+          <option value="2019">2019</option>
+          <option value="2020">2020</option>
+          <option value="2021">2021</option>
+          <option value="2022">2022</option>
+          <option value="2023">2023</option>
+          <option value="2024">2024</option>
+          <option value="2025">2025</option>
+          <option value="2026">2026</option>
+        </select>
+        <select id="paperMediumFilter" class="liquid-input px-3.5 py-2 text-sm rounded-full">
+          <option value="All">All Mediums</option>
+          <option value="Sinhala">Sinhala Medium</option>
+          <option value="English">English Medium</option>
+        </select>
+        <span id="paperCountLabel" class="text-xs font-medium t-muted ml-auto">15 papers found</span>
+      </div>
+
+      <!-- Papers Grid -->
+      <div id="papersGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 scroll-reveal is-visible" style=""></div>
+    </section>
+
+    <!-- LESSON MAPS SECTION -->
+    <section id="section-maps" class="space-y-5 hidden">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 glass-panel maps-theme-panel p-5 rounded-3xl scroll-reveal is-visible" style="">
+        <div>
+          <h2 class="text-xl font-bold t-primary">A/L ICT Lesson Maps</h2>
+          <p class="text-xs sm:text-sm t-secondary">Filter by unit. Open lesson map PDFs or add your own topic maps.</p>
+        </div>
+        <div class="flex items-center gap-2 shrink-0">
+          <button id="openAddMapModalBtn" type="button" class="px-4 py-2 rounded-full maps-theme-btn text-sm font-semibold flex items-center gap-1.5">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="plus" class="lucide lucide-plus w-4 h-4"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg>
+            Add Lesson Map
+          </button>
+        </div>
+      </div>
+
+      <!-- Lesson Map Filters -->
+      <div class="flex flex-wrap items-center gap-2.5 scroll-reveal is-visible" style="">
+        <select id="mapUnitFilter" class="liquid-input px-3.5 py-2 text-sm rounded-full"><option value="All">All Units</option><option value="Data vs Infomation">Data vs Infomation</option></select>
+        <span id="mapCountLabel" class="text-xs font-medium t-muted ml-auto">1 map found</span>
+      </div>
+
+      <!-- Lesson Maps Grid -->
+      <div id="mapsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 scroll-reveal is-visible" style="">
+          <article class="glass-card rounded-3xl p-5 flex flex-col justify-between scroll-reveal is-visible" style="">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="flex items-center gap-1.5 flex-wrap">
+                  <span class="px-2.5 py-0.5 rounded-full text-xs font-bold glass-accent-chip">A/L</span>
+                  <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold glass-chip">Lesson Map</span>
+                  <span class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-rose-500/20 text-rose-400 border border-rose-400/30">PDF</span>
+                </div>
+                <div class="flex items-center gap-1">
+                  <button type="button" data-save-map="map-custom-1796746605108" class="p-1.5 rounded-full border transition b-divider t-muted hover:text-amber-400" title="Save to Dashboard">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="bookmark" class="lucide lucide-bookmark w-4 h-4"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"></path></svg>
+                  </button>
+                  <button type="button" data-delete-map="map-custom-1796746605108" class="p-1.5 rounded-full border b-divider t-muted hover:text-rose-500 transition" title="Delete Lesson Map"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="trash-2" class="lucide lucide-trash-2 w-4 h-4"><path d="M3 6h18"></path><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"></path><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"></path><line x1="10" x2="10" y1="11" y2="17"></line><line x1="14" x2="14" y1="11" y2="17"></line></svg></button>
+                </div>
+              </div>
+
+              <h3 class="font-bold t-primary mt-3 text-base">Data vs Infomation</h3>
+              <div class="text-xs t-muted mt-1">Custom A/L ICT Unit</div>
+
+              
+                <button type="button" data-map-thumb="map-custom-1796746605108" class="mt-3 w-full rounded-2xl glass-sub hover:border-emerald-400/50 p-4 flex items-center gap-3 group transition text-left">
+                  <div class="w-12 h-12 rounded-xl bg-rose-500/20 border border-rose-400/40 text-rose-400 flex items-center justify-center shrink-0 group-hover:scale-105 transition">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="file-text" class="lucide lucide-file-text w-6 h-6"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg>
+                  </div>
+                  <div class="min-w-0 flex-1">
+                    <div class="text-xs font-bold t-primary truncate">56467_2025-05-24_17-09-24.pdf</div>
+                    <div class="text-[11px] t-muted mt-0.5">Click to Open or Download PDF</div>
+                  </div>
+                </button>
+              
+
+              
+                <div class="flex flex-wrap gap-1.5 mt-3">
+                  <span class="px-2.5 py-0.5 rounded-full glass-chip text-[11px] font-medium">Data vs Infomation</span>
+                </div>
+              
+            </div>
+
+            
+          </article>
+        </div>
+    </section>
+
+    <!-- SHORT NOTES SECTION -->
+    <section id="section-notes" class="space-y-5 hidden">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 glass-panel notes-theme-panel p-5 rounded-3xl scroll-reveal is-visible" style="">
+        <div>
+          <h2 class="text-xl font-bold t-primary">A/L ICT Short Notes &amp; Uploads</h2>
+          <p class="text-xs sm:text-sm t-secondary">Revision sheets with formulas &amp; code, plus upload your own PDF files, images, and text notes.</p>
+        </div>
+        <div class="flex items-center gap-2 shrink-0">
+          <button id="filterBookmarkedNotesBtn" type="button" class="px-3.5 py-2 rounded-full liquid-btn-ghost text-sm font-semibold flex items-center gap-1.5">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="bookmark" class="lucide lucide-bookmark w-4 h-4"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"></path></svg>
+            <span>Bookmarks Only</span>
+          </button>
+          <button id="openAddNoteModalBtn" type="button" class="px-4 py-2 rounded-full notes-theme-btn text-sm font-semibold flex items-center gap-1.5">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="plus" class="lucide lucide-plus w-4 h-4"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg>
+            Add Note / PDF / Image
+          </button>
+        </div>
+      </div>
+
+      <!-- Notes Count Bar -->
+      <div class="flex flex-wrap items-center gap-2.5 scroll-reveal is-visible" style="">
+        <span id="noteCountLabel" class="text-xs font-medium t-muted ml-auto">1 note found</span>
+      </div>
+
+      <!-- Notes Grid -->
+      <div id="notesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 scroll-reveal is-visible" style=""></div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="glass-bar mt-10 border-t b-divider scroll-reveal is-visible" style="">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 space-y-2.5 text-xs t-muted">
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-2">
+        <span>Learn ICT Hub • LMS by Gimhan Bhashitha</span>
+        <span class="font-medium t-secondary">©2027. All rights reserved.</span>
+      </div>
+      <div class="pt-2.5 border-t b-divider flex flex-col items-center justify-center gap-1.5 text-center">
+        <div>
+          <span class="font-semibold t-secondary">Contact Developer:</span>
+          <a href="mailto:gimhanbhashitha77@gmail.com" class="t-accent hover:underline font-medium ml-1">gimhanbhashitha77@gmail.com</a>
+        </div>
+        <a href="https://t.me/gimhanbhashitha" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 t-secondary hover:t-accent transition font-medium">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-4 h-4 text-sky-400 shrink-0" aria-hidden="true">
+            <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"></path>
+          </svg>
+          <span>t.me/gimhanbhashitha</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL: MCQ PRACTICE QUIZ -->
+  <div id="quizModal" class="fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-md flex items-center justify-center p-4 hidden">
+    <div class="glass-modal rounded-3xl max-w-xl w-full overflow-hidden max-h-[90vh] flex flex-col">
+      <div class="px-5 py-4 bg-gradient-to-r from-sky-500/25 to-indigo-500/25 border-b b-divider flex items-center justify-between">
+        <div>
+          <div id="quizModalTitle" class="font-bold text-base t-primary">Quick MCQ Quiz</div>
+          <div id="quizProgressText" class="text-xs t-accent">Status: Coming Soon</div>
+        </div>
+        <button id="closeQuizModalBtn" type="button" class="p-1.5 rounded-full t-secondary hover:bg-sky-500/15" aria-label="Close quiz">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="x" class="lucide lucide-x w-5 h-5"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
+        </button>
+      </div>
+      <div id="quizBody" class="p-5 overflow-y-auto space-y-4">
+        <div class="text-center py-8 px-4 space-y-4">
+          <div class="w-16 h-16 rounded-2xl mx-auto flex items-center justify-center bg-amber-500/20 border border-amber-400/40 text-amber-400">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="clock" class="lucide lucide-clock w-8 h-8"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+          </div>
+          <h3 class="text-2xl font-extrabold t-primary">Coming Soon</h3>
+          <p class="text-sm t-secondary max-w-sm mx-auto">
+            Quick MCQ Quiz is currently being prepared and will be available soon.
+          </p>
+          <div class="pt-2">
+            <button type="button" id="comingSoonCloseBtn" class="px-5 py-2.5 rounded-full liquid-btn text-sm font-semibold">
+              Close
+            </button>
+          </div>
+        </div>
+      </div>
+      <div id="quizFooter" class="px-5 py-3.5 glass-sub border-t b-divider flex items-center justify-between hidden">
+        <span id="quizScoreBadge" class="text-xs font-bold t-secondary">Score: 0</span>
+        <button id="quizNextBtn" type="button" class="px-4 py-2 rounded-full liquid-btn text-sm font-semibold disabled:opacity-40">
+          Next Question →
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: PAPER MARKING SCHEME / DETAILS -->
+  <div id="paperDetailModal" class="hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-md flex items-center justify-center p-4">
+    <div class="glass-modal rounded-3xl max-w-lg w-full overflow-hidden max-h-[88vh] flex flex-col">
+      <div class="px-5 py-4 border-b b-divider flex items-center justify-between">
+        <h3 id="paperDetailTitle" class="font-bold t-primary">Paper Marking Highlights</h3>
+        <button id="closePaperDetailBtn" type="button" class="p-1.5 rounded-full t-muted hover:t-primary hover:bg-sky-500/10" aria-label="Close details">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="x" class="lucide lucide-x w-5 h-5"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
+        </button>
+      </div>
+      <div id="paperDetailBody" class="p-5 overflow-y-auto space-y-4 text-sm t-secondary"></div>
+    </div>
+  </div>
+
+  <!-- MODAL: IN-PAGE PDF & IMAGE VIEWER -->
+  <div id="mediaViewerModal" class="fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-md flex items-center justify-center p-4 hidden">
+    <div id="mediaViewerDialog" class="glass-modal rounded-3xl max-w-4xl w-full overflow-hidden max-h-[92vh] flex flex-col">
+      <div class="px-4 sm:px-5 py-3 border-b b-divider flex items-center justify-between gap-2">
+        <div class="flex items-center gap-2 min-w-0">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="file-check" class="lucide lucide-file-check w-4 h-4 t-accent shrink-0"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="m9 15 2 2 4-4"></path></svg>
+          <h3 id="mediaViewerTitle" class="font-bold t-primary truncate text-sm sm:text-base">56467_2025-05-24_17-09-24.pdf</h3>
+        </div>
+        <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+          <button id="mediaFullscreenBtn" type="button" class="px-3 py-1.5 rounded-full liquid-btn-ghost text-xs font-semibold flex items-center gap-1.5" aria-label="Toggle full screen"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="maximize-2" class="lucide lucide-maximize-2 w-3.5 h-3.5"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" x2="14" y1="3" y2="10"></line><line x1="3" x2="10" y1="21" y2="14"></line></svg><span id="mediaFullscreenLabel">Full Screen</span></button>
+          <a id="mediaDownloadLink" href="blob:null/eeeeaa6d-c146-4a66-b714-2369f2a60008" download="56467_2025-05-24_17-09-24.pdf" class="px-3 py-1.5 rounded-full liquid-btn text-xs font-semibold flex items-center gap-1.5">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="download" class="lucide lucide-download w-3.5 h-3.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" x2="12" y1="15" y2="3"></line></svg>
+            <span class="hidden sm:inline">Download</span>
+          </a>
+          <button id="closeMediaViewerBtn" type="button" class="p-1.5 rounded-full t-muted hover:t-primary hover:bg-sky-500/10" aria-label="Close preview">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="x" class="lucide lucide-x w-5 h-5"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
+          </button>
+        </div>
+      </div>
+      <div id="mediaViewerBody" class="p-2.5 sm:p-4 overflow-auto flex-1 flex flex-col items-center bg-black/25 gap-3"></div>
+    </div>
+  </div>
+
+  <!-- MODAL: ADD PAST PAPER (PDF + TEXT + IMAGE) -->
+  <div id="addPaperModal" class="fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-md flex items-center justify-center p-4 hidden">
+    <div class="glass-modal rounded-3xl max-w-lg w-full overflow-hidden max-h-[92vh] flex flex-col">
+      <div class="px-5 py-4 border-b b-divider flex items-center justify-between shrink-0">
+        <h3 class="font-bold t-primary">Add A/L Past Paper (PDF, Text &amp; Image)</h3>
+        <button id="closeAddPaperBtn" type="button" class="p-1.5 rounded-full t-muted hover:t-primary hover:bg-sky-500/10">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="x" class="lucide lucide-x w-5 h-5"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
+        </button>
+      </div>
+      <form id="addPaperForm" class="p-5 space-y-3.5 overflow-y-auto">
+        <div>
+          <label class="block text-xs font-semibold t-secondary mb-1">Paper Title</label>
+          <input id="newPaperTitle" type="text" required="" placeholder="e.g., 2024 A/L ICT Term Test - Western Province" class="liquid-input w-full px-3.5 py-2 text-sm rounded-2xl">
+        </div>
+        <div class="grid grid-cols-2 gap-2.5">
+          <div>
+            <label class="block text-xs font-semibold t-secondary mb-1">Year</label>
+            <input id="newPaperYear" type="number" min="2010" max="2030" value="2024" required="" class="liquid-input w-full px-3 py-2 text-sm rounded-2xl">
+          </div>
+          <div>
+            <label class="block text-xs font-semibold t-secondary mb-1">Medium</label>
+            <select id="newPaperMedium" class="liquid-input w-full px-3 py-2 text-sm rounded-2xl">
+              <option value="Sinhala">Sinhala</option>
+              <option value="English">English</option>
+            </select>
+          </div>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold t-secondary mb-1">Topics Covered (comma separated)</label>
+          <input id="newPaperTopics" type="text" placeholder="e.g., Logic Gates, Python, DBMS" class="liquid-input w-full px-3.5 py-2 text-sm rounded-2xl">
+        </div>
+        <div>
+          <label class="block text-xs font-semibold t-secondary mb-1">Notes / Text Highlights (Optional)</label>
+          <textarea id="newPaperText" rows="2" placeholder="Add exam notes, marking points, or reminders..." class="liquid-input w-full px-3.5 py-2 text-sm rounded-2xl"></textarea>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div class="upload-drop rounded-2xl p-3">
+            <label class="block text-xs font-semibold t-accent mb-1.5 flex items-center gap-1.5">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="file-text" class="lucide lucide-file-text w-3.5 h-3.5"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg>
+              Upload PDF File
+            </label>
+            <input id="newPaperPdfFile" type="file" accept="application/pdf" class="block w-full text-xs t-secondary file:mr-2 file:py-1 file:px-2.5 file:rounded-full file:border-0 file:text-xs file:font-semibold file:bg-sky-500/20 file:text-sky-400 hover:file:bg-sky-500/30 cursor-pointer">
+            <div id="paperPdfStatus" class="text-[11px] t-muted mt-1 truncate">No PDF selected</div>
+          </div>
+          <div class="upload-drop rounded-2xl p-3">
+            <label class="block text-xs font-semibold t-accent mb-1.5 flex items-center gap-1.5">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="image" class="lucide lucide-image w-3.5 h-3.5"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"></rect><circle cx="9" cy="9" r="2"></circle><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"></path></svg>
+              <span data-i18n="uploadThumbnail">Upload Thumbnail Image</span>
+            </label>
+            <input id="newPaperImgFile" type="file" accept="image/*" class="block w-full text-xs t-secondary file:mr-2 file:py-1 file:px-2.5 file:rounded-full file:border-0 file:text-xs file:font-semibold file:bg-sky-500/20 file:text-sky-400 hover:file:bg-sky-500/30 cursor-pointer">
+            <div id="paperImgPreviewWrap" class="mt-2 hidden">
+              <img id="paperImgPreview" src="" alt="Thumbnail preview" class="max-h-20 rounded-xl object-cover border b-divider">
+            </div>
+            <div id="paperImgStatus" class="text-[11px] t-muted mt-1 truncate">No thumbnail selected</div>
+          </div>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold t-secondary mb-1">Or External PDF / Google Drive Link (Optional)</label>
+          <input id="newPaperUrl" type="url" placeholder="https://drive.google.com/..." class="liquid-input w-full px-3.5 py-2 text-sm rounded-2xl">
+        </div>
+        <div class="pt-2 flex justify-end gap-2">
+          <button type="button" id="cancelAddPaperBtn" class="px-4 py-2 rounded-full liquid-btn-ghost text-sm font-semibold">Cancel</button>
+          <button type="submit" class="px-4 py-2 rounded-full liquid-btn text-sm font-semibold">Save Paper</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL: ADD CUSTOM NOTE (TEXT + PDF + IMAGE) -->
+  <div id="addNoteModal" class="fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-md flex items-center justify-center p-4 hidden">
+    <div class="glass-modal rounded-3xl max-w-lg w-full overflow-hidden max-h-[92vh] flex flex-col">
+      <div class="px-5 py-4 border-b b-divider flex items-center justify-between shrink-0">
+        <h3 class="font-bold t-primary">Add Note (Text, Image &amp; PDF)</h3>
+        <button id="closeAddNoteBtn" type="button" class="p-1.5 rounded-full t-muted hover:t-primary hover:bg-sky-500/10">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="x" class="lucide lucide-x w-5 h-5"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
+        </button>
+      </div>
+      <form id="addNoteForm" class="p-5 space-y-3.5 overflow-y-auto">
+        <div>
+          <label class="block text-xs font-semibold t-secondary mb-1">Title</label>
+          <input id="newNoteTitle" type="text" required="" placeholder="e.g., Subnetting Mind Map / SQL Revision Sheet" class="liquid-input w-full px-3.5 py-2 text-sm rounded-2xl">
+        </div>
+        <div>
+          <label class="block text-xs font-semibold t-secondary mb-1">Text Content / Key Points (one per line)</label>
+          <textarea id="newNoteContent" rows="3" placeholder="Write concise points, formulas, or paste text notes..." class="liquid-input w-full px-3.5 py-2 text-sm rounded-2xl"></textarea>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div class="upload-drop rounded-2xl p-3">
+            <label class="block text-xs font-semibold t-accent mb-1.5 flex items-center gap-1.5">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="image" class="lucide lucide-image w-3.5 h-3.5"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"></rect><circle cx="9" cy="9" r="2"></circle><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"></path></svg>
+              Attach Image (Photo / Diagram)
+            </label>
+            <input id="newNoteImgFile" type="file" accept="image/*" class="block w-full text-xs t-secondary file:mr-2 file:py-1 file:px-2.5 file:rounded-full file:border-0 file:text-xs file:font-semibold file:bg-sky-500/20 file:text-sky-400 hover:file:bg-sky-500/30 cursor-pointer">
+            <div id="noteImgPreviewWrap" class="mt-2 hidden">
+              <img id="noteImgPreview" src="" alt="Preview" class="max-h-24 rounded-xl object-cover border b-divider">
+            </div>
+            <div id="noteImgStatus" class="text-[11px] t-muted mt-1 truncate">No image selected</div>
+          </div>
+          <div class="upload-drop rounded-2xl p-3">
+            <label class="block text-xs font-semibold t-accent mb-1.5 flex items-center gap-1.5">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="file-text" class="lucide lucide-file-text w-3.5 h-3.5"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg>
+              Attach PDF Document
+            </label>
+            <input id="newNotePdfFile" type="file" accept="application/pdf" class="block w-full text-xs t-secondary file:mr-2 file:py-1 file:px-2.5 file:rounded-full file:border-0 file:text-xs file:font-semibold file:bg-sky-500/20 file:text-sky-400 hover:file:bg-sky-500/30 cursor-pointer">
+            <div id="notePdfStatus" class="text-[11px] t-muted mt-1 truncate">No PDF selected</div>
+          </div>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold t-secondary mb-1">Code / Formula Snippet (Optional)</label>
+          <textarea id="newNoteCode" rows="2" placeholder="e.g., SELECT * FROM Students WHERE marks &gt;= 75;" class="liquid-input w-full px-3.5 py-2 text-xs font-mono rounded-2xl"></textarea>
+        </div>
+        <div class="pt-2 flex justify-end gap-2">
+          <button type="button" id="cancelAddNoteBtn" class="px-4 py-2 rounded-full liquid-btn-ghost text-sm font-semibold">Cancel</button>
+          <button type="submit" class="px-4 py-2 rounded-full liquid-btn text-sm font-semibold">Save Note</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL: USER NAME LOGIN / WELCOME -->
+  <div id="nameModal" class="fixed inset-0 z-50 bg-slate-950/70 backdrop-blur-md flex items-center justify-center p-4 hidden">
+    <div class="glass-modal rounded-3xl max-w-md w-full overflow-hidden p-6 space-y-4">
+      <div class="flex items-center gap-3">
+        <div class="w-11 h-11 rounded-2xl liquid-btn flex items-center justify-center shrink-0">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="user-check" class="lucide lucide-user-check w-5 h-5"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><polyline points="16 11 18 13 22 9"></polyline></svg>
+        </div>
+        <div>
+          <div class="text-xs font-bold uppercase tracking-wider t-accent">Welcome back</div>
+          <h3 class="text-lg font-extrabold t-primary">Sign in to Learn ICT Hub</h3>
+        </div>
+      </div>
+      <p class="text-sm t-secondary">Enter your name so we can personalize your dashboard greeting and study tracker.</p>
+      <form id="nameForm" class="space-y-4">
+        <div>
+          <label for="userNameInput" class="block text-xs font-semibold t-secondary mb-1.5">Your Name <span class="text-rose-400">*</span></label>
+          <input id="userNameInput" type="text" required="" maxlength="40" autocomplete="username" placeholder="Enter your name" class="liquid-input w-full px-4 py-2.5 text-sm rounded-2xl">
+        </div>
+        <div id="adminModeNotice" class="rounded-2xl p-3 bg-amber-500/15 border border-amber-400/40 text-amber-300 text-xs font-semibold flex items-center gap-2">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="shield-alert" class="lucide lucide-shield-alert w-4 h-4 shrink-0 text-amber-400"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path><path d="M12 8v4"></path><path d="M12 16h.01"></path></svg>
+          <span>You are logging into Admin Mode</span>
+        </div>
+        <div id="adminPasswordWrap" class="">
+          <label for="adminPasswordInput" class="block text-xs font-semibold t-secondary mb-1.5">Admin Password <span class="text-rose-400">*</span></label>
+          <input id="adminPasswordInput" type="password" autocomplete="current-password" placeholder="Enter admin password" class="liquid-input w-full px-4 py-2.5 text-sm rounded-2xl" required="">
+        </div>
+        <div id="nameFormError" class="hidden rounded-2xl p-2.5 bg-rose-500/15 border border-rose-400/40 text-rose-300 text-xs font-semibold"></div>
+        <div class="flex justify-end gap-2">
+          <button type="submit" class="px-5 py-2 rounded-full liquid-btn text-sm font-semibold">Continue →</button>
+        </div>
+      </form>
+      <div class="pt-3 border-t b-divider text-center text-xs font-medium t-muted">
+        LMS by Gimhan Bhashitha
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: ADD LESSON MAP -->
+  <div id="addMapModal" class="fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-md flex items-center justify-center p-4 hidden">
+    <div class="glass-modal rounded-3xl max-w-lg w-full overflow-hidden max-h-[92vh] flex flex-col">
+      <div class="px-5 py-4 border-b b-divider flex items-center justify-between shrink-0">
+        <h3 class="font-bold t-primary">Add Custom Lesson Map</h3>
+        <button id="closeAddMapBtn" type="button" class="p-1.5 rounded-full t-muted hover:t-primary hover:bg-sky-500/10">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="x" class="lucide lucide-x w-5 h-5"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
+        </button>
+      </div>
+      <form id="addMapForm" class="p-5 space-y-3.5 overflow-y-auto">
+        <div>
+          <label class="block text-xs font-semibold t-secondary mb-1">Unit / Map Title</label>
+          <input id="newMapTitle" type="text" required="" placeholder="e.g., Logic Gates &amp; K-Maps" class="liquid-input w-full px-3.5 py-2 text-sm rounded-2xl">
+        </div>
+        <div>
+          <label class="block text-xs font-semibold t-secondary mb-1">Short Subtitle</label>
+          <input id="newMapSubtitle" type="text" placeholder="e.g., Truth tables, De Morgan &amp; SOP simplification" class="liquid-input w-full px-3.5 py-2 text-sm rounded-2xl">
+        </div>
+        <div>
+          <label class="block text-xs font-semibold t-secondary mb-1">Topic Nodes (one topic per line)</label>
+          <textarea id="newMapTopics" rows="4" required="" placeholder="Basic Gates
+Universal Gates
+De Morgan's Laws
+Karnaugh Maps" class="liquid-input w-full px-3.5 py-2 text-sm rounded-2xl"></textarea>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold t-secondary mb-1">Key Points / Exam Tip (Optional)</label>
+          <textarea id="newMapTip" rows="2" placeholder="Write a quick summary or exam tip for these topics..." class="liquid-input w-full px-3.5 py-2 text-sm rounded-2xl"></textarea>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div class="upload-drop rounded-2xl p-3">
+            <label class="block text-xs font-semibold t-accent mb-1.5 flex items-center gap-1.5">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="file-text" class="lucide lucide-file-text w-3.5 h-3.5"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg>
+              <span data-i18n="uploadPdfFile">Upload PDF File</span>
+            </label>
+            <input id="newMapPdfFile" type="file" accept="application/pdf" class="block w-full text-xs t-secondary file:mr-2 file:py-1 file:px-2.5 file:rounded-full file:border-0 file:text-xs file:font-semibold file:bg-sky-500/20 file:text-sky-400 hover:file:bg-sky-500/30 cursor-pointer">
+            <div id="mapPdfStatus" class="text-[11px] t-muted mt-1 truncate">No PDF selected</div>
+          </div>
+          <div class="upload-drop rounded-2xl p-3">
+            <label class="block text-xs font-semibold t-accent mb-1.5 flex items-center gap-1.5">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="image" class="lucide lucide-image w-3.5 h-3.5"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"></rect><circle cx="9" cy="9" r="2"></circle><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"></path></svg>
+              <span data-i18n="uploadThumbnail">Upload Thumbnail Image</span>
+            </label>
+            <input id="newMapImgFile" type="file" accept="image/*" class="block w-full text-xs t-secondary file:mr-2 file:py-1 file:px-2.5 file:rounded-full file:border-0 file:text-xs file:font-semibold file:bg-sky-500/20 file:text-sky-400 hover:file:bg-sky-500/30 cursor-pointer">
+            <div id="mapImgPreviewWrap" class="mt-2 hidden">
+              <img id="mapImgPreview" src="" alt="Thumbnail preview" class="max-h-20 rounded-xl object-cover border b-divider">
+            </div>
+            <div id="mapImgStatus" class="text-[11px] t-muted mt-1 truncate">No thumbnail selected</div>
+          </div>
+        </div>
+        <div class="pt-2 flex justify-end gap-2">
+          <button type="button" id="cancelAddMapBtn" class="px-4 py-2 rounded-full liquid-btn-ghost text-sm font-semibold">Cancel</button>
+          <button type="submit" class="px-4 py-2 rounded-full liquid-btn text-sm font-semibold">Save Lesson Map</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+
+  <!-- Side Floating Feedback Button -->
+  <button id="sideFeedbackBtn" type="button" class="side-feedback-tab fixed right-0 top-1/2 -translate-y-1/2 z-40 px-2.5 py-3.5 rounded-l-2xl liquid-btn text-xs font-bold flex items-center gap-1.5 shadow-2xl" aria-label="Send Feedback">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="message-square-heart" class="lucide lucide-message-square-heart w-4 h-4 rotate-90"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path><path d="M14.8 7.5a1.84 1.84 0 0 0-2.6 0l-.2.3-.3-.3a1.84 1.84 0 1 0-2.4 2.8L12 13l2.7-2.7c.9-.9.8-2.1.1-2.8"></path></svg>
+    <span data-i18n="feedbackTab">Feedback</span>
+  </button>
+
+  <!-- MODAL: PDF ACTION (CLICK THUMBNAIL -> OPEN OR DOWNLOAD) -->
+  <div id="pdfActionModal" class="fixed inset-0 z-50 bg-slate-950/65 backdrop-blur-md flex items-center justify-center p-4 hidden">
+    <div class="glass-modal rounded-3xl max-w-md w-full overflow-hidden flex flex-col">
+      <div class="px-5 py-4 border-b b-divider flex items-center justify-between">
+        <div class="flex items-center gap-2 min-w-0">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="file-text" class="lucide lucide-file-text w-4 h-4 t-accent shrink-0"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg>
+          <h3 id="pdfActionTitle" class="font-bold t-primary truncate text-sm sm:text-base">Data vs Infomation</h3>
+        </div>
+        <button id="closePdfActionBtn" type="button" class="p-1.5 rounded-full t-muted hover:t-primary hover:bg-sky-500/10" aria-label="Close">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="x" class="lucide lucide-x w-5 h-5"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
+        </button>
+      </div>
+      <div class="p-5 space-y-4">
+        <div id="pdfActionThumbWrap" class="overflow-hidden rounded-2xl border b-divider bg-black/20 hidden">
+          <img id="pdfActionThumbImg" src="assets/images/img-07.jpg" alt="Thumbnail" class="w-full max-h-56 object-cover">
+        </div>
+        <div id="pdfActionDefaultPreview" class="rounded-2xl glass-sub p-6 flex flex-col items-center justify-center text-center gap-2">
+          <div class="w-14 h-14 rounded-2xl bg-rose-500/20 border border-rose-400/40 text-rose-400 flex items-center justify-center">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="file-text" class="lucide lucide-file-text w-7 h-7"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg>
+          </div>
+          <div id="pdfActionFileName" class="text-xs font-semibold t-secondary break-all">56467_2025-05-24_17-09-24.pdf</div>
+        </div>
+        <p class="text-xs t-muted text-center" data-i18n="pdfActionHint">Choose whether to open and read this PDF here or download it to your device.</p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+          <button id="pdfActionOpenBtn" type="button" class="px-4 py-3 rounded-2xl liquid-btn text-sm font-bold flex items-center justify-center gap-2">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="eye" class="lucide lucide-eye w-4 h-4"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"></path><circle cx="12" cy="12" r="3"></circle></svg>
+            <span data-i18n="openPdf">Open PDF</span>
+          </button>
+          <button id="pdfActionDownloadBtn" type="button" class="px-4 py-3 rounded-2xl liquid-btn-ghost text-sm font-bold flex items-center justify-center gap-2">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="download" class="lucide lucide-download w-4 h-4"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" x2="12" y1="15" y2="3"></line></svg>
+            <span data-i18n="downloadPdf">Download PDF</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: NEW USER ONBOARDING TIPS -->
+  <div id="tipsModal" class="hidden fixed inset-0 z-50 bg-slate-950/70 backdrop-blur-md flex items-center justify-center p-4">
+    <div class="glass-modal rounded-3xl max-w-lg w-full overflow-hidden flex flex-col max-h-[90vh]">
+      <div class="px-5 py-4 bg-gradient-to-r from-sky-500/25 to-indigo-500/25 border-b b-divider flex items-center justify-between">
+        <div class="flex items-center gap-2.5">
+          <div class="w-9 h-9 rounded-2xl liquid-btn flex items-center justify-center shrink-0">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="lightbulb" class="lucide lucide-lightbulb w-4 h-4"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"></path><path d="M9 18h6"></path><path d="M10 22h4"></path></svg>
+          </div>
+          <div>
+            <h3 id="tipsModalTitle" class="font-bold t-primary text-base" data-i18n="tipsTitle">Quick Tips for New Users</h3>
+            <p class="text-xs t-muted" data-i18n="tipsSubtitle">Learn how to get the most out of Learn ICT Hub</p>
+          </div>
+        </div>
+        <button id="skipTipsTopBtn" type="button" class="px-3 py-1.5 rounded-full liquid-btn-ghost text-xs font-semibold" data-i18n="skipBtn">Skip</button>
+      </div>
+      <div class="p-5 overflow-y-auto space-y-3">
+        <div class="glass-sub rounded-2xl p-3.5 flex items-start gap-3">
+          <div class="w-8 h-8 rounded-xl bg-violet-500/20 border border-violet-400/35 text-violet-400 flex items-center justify-center shrink-0 mt-0.5">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="layers" class="lucide lucide-layers w-4 h-4"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"></path><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"></path><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"></path></svg>
+          </div>
+          <div>
+            <div class="text-sm font-bold t-primary" data-i18n="tip1Title">Color-Themed Study Tabs</div>
+            <p class="text-xs t-secondary mt-0.5" data-i18n="tip1Desc">Use Past Papers, Lesson Maps, and Short Notes tabs to browse materials organized by section.</p>
+          </div>
+        </div>
+        <div class="glass-sub rounded-2xl p-3.5 flex items-start gap-3">
+          <div class="w-8 h-8 rounded-xl bg-rose-500/20 border border-rose-400/35 text-rose-400 flex items-center justify-center shrink-0 mt-0.5">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="mouse-pointer-click" class="lucide lucide-mouse-pointer-click w-4 h-4"><path d="M14 4.1 12 6"></path><path d="m5.1 8-2.9-.8"></path><path d="m6 12-1.9 2"></path><path d="M7.2 2.2 8 5.1"></path><path d="M9.037 9.69a.498.498 0 0 1 .653-.653l11 4.5a.5.5 0 0 1-.074.949l-4.349 1.041a1 1 0 0 0-.74.739l-1.04 4.35a.5.5 0 0 1-.95.074z"></path></svg>
+          </div>
+          <div>
+            <div class="text-sm font-bold t-primary" data-i18n="tip2Title">Click Thumbnails to Open or Download PDFs</div>
+            <p class="text-xs t-secondary mt-0.5" data-i18n="tip2Desc">Tap any thumbnail card to view the PDF right inside the site or download it for offline study.</p>
+          </div>
+        </div>
+        <div class="glass-sub rounded-2xl p-3.5 flex items-start gap-3">
+          <div class="w-8 h-8 rounded-xl bg-amber-500/20 border border-amber-400/35 text-amber-400 flex items-center justify-center shrink-0 mt-0.5">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="bookmark" class="lucide lucide-bookmark w-4 h-4"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"></path></svg>
+          </div>
+          <div>
+            <div class="text-sm font-bold t-primary" data-i18n="tip3Title">Save Items to Your Dashboard</div>
+            <p class="text-xs t-secondary mt-0.5" data-i18n="tip3Desc">Click the bookmark icon on any paper, map, or note to pin it in your Dashboard for fast access.</p>
+          </div>
+        </div>
+        <div class="glass-sub rounded-2xl p-3.5 flex items-start gap-3">
+          <div class="w-8 h-8 rounded-xl bg-emerald-500/20 border border-emerald-400/35 text-emerald-400 flex items-center justify-center shrink-0 mt-0.5">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="languages" class="lucide lucide-languages w-4 h-4"><path d="m5 8 6 6"></path><path d="m4 14 6-6 2-3"></path><path d="M2 5h12"></path><path d="M7 2h1"></path><path d="m22 22-5-10-5 10"></path><path d="M14 18h6"></path></svg>
+          </div>
+          <div>
+            <div class="text-sm font-bold t-primary" data-i18n="tip4Title">Dark / White Mode &amp; Sinhala / English</div>
+            <p class="text-xs t-secondary mt-0.5" data-i18n="tip4Desc">Switch themes (Dark/White) or language (EN / සිං) anytime from the top navigation bar.</p>
+          </div>
+        </div>
+      </div>
+      <div class="px-5 py-3.5 glass-sub border-t b-divider flex items-center justify-between gap-2">
+        <button id="skipTipsBtn" type="button" class="px-4 py-2 rounded-full liquid-btn-ghost text-xs sm:text-sm font-semibold" data-i18n="skipTips">Skip Tips</button>
+        <button id="finishTipsBtn" type="button" class="px-5 py-2 rounded-full liquid-btn text-xs sm:text-sm font-semibold" data-i18n="getStarted">Got it, Let's Start →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: SIDE FEEDBACK FORM -->
+  <div id="feedbackModal" class="fixed inset-0 z-50 bg-slate-950/65 backdrop-blur-md flex items-center justify-end p-0 sm:p-4 hidden">
+    <div class="glass-modal rounded-none sm:rounded-3xl max-w-md w-full h-full sm:h-auto sm:max-h-[90vh] overflow-hidden flex flex-col">
+      <div class="px-5 py-4 border-b b-divider flex items-center justify-between shrink-0">
+        <div class="flex items-center gap-2.5">
+          <div class="w-9 h-9 rounded-2xl liquid-btn flex items-center justify-center shrink-0">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="mail" class="lucide lucide-mail w-4 h-4"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+          </div>
+          <div>
+            <h3 class="font-bold t-primary text-base" data-i18n="feedbackTitle">Send Feedback</h3>
+            <p class="text-[11px] t-muted">gimhanbhashitha77@gmail.com</p>
+          </div>
+        </div>
+        <button id="closeFeedbackBtn" type="button" class="p-1.5 rounded-full t-muted hover:t-primary hover:bg-sky-500/10" aria-label="Close feedback">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="x" class="lucide lucide-x w-5 h-5"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
+        </button>
+      </div>
+      <form id="feedbackForm" class="p-5 space-y-3.5 overflow-y-auto flex-1">
+        <div>
+          <label for="feedbackNameInput" class="block text-xs font-semibold t-secondary mb-1" data-i18n="feedbackNameLabel">Your Name</label>
+          <input id="feedbackNameInput" type="text" required="" placeholder="Enter your name" class="liquid-input w-full px-3.5 py-2 text-sm rounded-2xl">
+        </div>
+        <div>
+          <label for="feedbackTypeSelect" class="block text-xs font-semibold t-secondary mb-1" data-i18n="feedbackTypeLabel">Feedback Category</label>
+          <select id="feedbackTypeSelect" class="liquid-input w-full px-3.5 py-2 text-sm rounded-2xl">
+            <option value="Suggestion">Suggestion / Idea</option>
+            <option value="Bug Report">Bug / Issue Report</option>
+            <option value="Content Request">Past Paper / Note Request</option>
+            <option value="Other">General Feedback</option>
+          </select>
+        </div>
+        <div>
+          <label for="feedbackMsgInput" class="block text-xs font-semibold t-secondary mb-1" data-i18n="feedbackMsgLabel">Your Message</label>
+          <textarea id="feedbackMsgInput" rows="4" required="" placeholder="Write your feedback or suggestion..." class="liquid-input w-full px-3.5 py-2 text-sm rounded-2xl"></textarea>
+        </div>
+        <div class="rounded-2xl glass-sub p-3 text-[11px] t-muted flex items-center justify-between gap-2">
+          <span class="truncate">To: <strong class="t-primary">gimhanbhashitha77@gmail.com</strong></span>
+          <button id="copyFeedbackEmailBtn" type="button" class="px-2.5 py-1 rounded-full liquid-btn-ghost text-[11px] font-semibold shrink-0" data-i18n="copyEmail">Copy Email</button>
+        </div>
+        <div class="pt-2 flex items-center justify-end gap-2">
+          <button type="button" id="cancelFeedbackBtn" class="px-4 py-2 rounded-full liquid-btn-ghost text-sm font-semibold" data-i18n="cancelBtn">Cancel</button>
+          <button type="submit" class="px-5 py-2 rounded-full liquid-btn text-sm font-semibold flex items-center gap-1.5">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="send" class="lucide lucide-send w-4 h-4"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"></path><path d="m21.854 2.147-10.94 10.939"></path></svg>
+            <span data-i18n="sendFeedbackBtn">Send Feedback</span>
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toastContainer" class="fixed bottom-5 right-5 z-50 space-y-2 pointer-events-none"></div>
+
+  <!-- Embedded Admin-Uploaded Content (Saved inside HTML file) -->
+  <script src="data/data.js"></script>
+
+  <script src="js/app.js"></script>
+
+</body></html>
