@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Logic Gate Lab</title>
+<meta name="claude:search" content="An interactive logic gate lab with a liquid glass look. Flip two or three inputs, watch the wires and LED light up, and read the truth table for AND, OR, NOT, NAND, NOR, XOR and XNOR gates.">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600&family=Noto+Sans+Sinhala:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light;--bg:#dfe8ff;--ink:#14163a;--glass:rgba(255,255,255,.35);--edge:rgba(255,255,255,.8);--wire:rgba(20,22,58,.3);--on:#ff9f1c;--b1:#5ee7df;--b2:#b490ff;--b3:#ff8fc7}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0b0c24;--ink:#f1f2ff;--glass:rgba(255,255,255,.08);--edge:rgba(255,255,255,.28);--wire:rgba(255,255,255,.28);--b1:#136f78;--b2:#4b2e9e;--b3:#8c2a64}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0b0c24;--ink:#f1f2ff;--glass:rgba(255,255,255,.08);--edge:rgba(255,255,255,.28);--wire:rgba(255,255,255,.28);--b1:#136f78;--b2:#4b2e9e;--b3:#8c2a64}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:var(--ink);font:16px/1.6 "Outfit","Noto Sans Sinhala",system-ui,sans-serif;background:radial-gradient(circle at 10% 15%,var(--b1),transparent 40%),radial-gradient(circle at 95% 40%,var(--b2),transparent 45%),radial-gradient(circle at 25% 90%,var(--b3),transparent 45%),var(--bg);background-attachment:fixed}
+main{max-width:620px;margin:auto;padding:16px}
+h1{margin:0 0 6px;font-size:2rem}h2{margin:0 0 6px;font-size:1.2rem}
+.glass,nav,svg{background:linear-gradient(135deg,var(--glass),transparent 60%,var(--glass));backdrop-filter:blur(18px) saturate(180%);-webkit-backdrop-filter:blur(18px) saturate(180%);border:1px solid var(--edge);border-radius:24px;box-shadow:inset 0 1px 1px var(--edge),inset 0 -8px 20px var(--glass),0 12px 32px rgba(10,10,50,.18)}
+.glass{padding:14px 18px;margin-top:14px}
+nav{display:flex;flex-wrap:wrap;gap:6px;padding:10px;margin-bottom:14px;justify-content:center}
+button{font:600 .95rem "Outfit","Noto Sans Sinhala",system-ui,sans-serif;color:var(--ink);background:transparent;border:1px solid transparent;border-radius:99px;padding:6px 14px;cursor:pointer}
+button[aria-pressed="true"]{background:var(--glass);border-color:var(--edge);box-shadow:inset 0 2px 3px var(--edge),0 4px 12px rgba(10,10,50,.25)}
+button:focus-visible,g[role]:focus-visible{outline:3px solid var(--on)}
+svg{width:100%;display:block}
+.w{stroke:var(--wire);stroke-width:6;fill:none;stroke-linecap:round}.w.on{stroke:var(--on);filter:drop-shadow(0 0 5px var(--on))}
+g[role]{cursor:pointer}
+table{width:100%;border-collapse:collapse;text-align:center}
+td,th{border-bottom:1px solid var(--edge);padding:6px}
+tr.now{background:var(--on);color:#14163a;font-weight:600}
+.row{display:grid;gap:14px;align-items:start}.row .glass{margin:0}
+@media(min-width:760px){main{max-width:920px}.row{grid-template-columns:1.6fr 1fr}}
+select,input{font:inherit;padding:6px 10px;border-radius:10px;border:1px solid var(--edge);background:#fff;color:#14163a;margin-bottom:8px;max-width:100%}
+#tools svg{margin:8px 0}
+/* calm background */
+body{background:#e9f1ea}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) body{background:#16232b}}
+:root[data-theme="dark"] body{background:#16232b}
+footer{max-width:920px;margin:16px auto 0;padding:16px;border-top:1px solid var(--wire);text-align:center;font-size:.85rem;overflow-wrap:anywhere}
+footer a{color:inherit}
+</style>
+</head>
+<body>
+<main>
+<p><a href="index.html" style="color:inherit" id="back">← Back to home</a></p>
+<nav id="langs"><button data-l="en">English</button><button data-l="si">සිංහල</button></nav>
+<h1>Logic Gate Lab</h1>
+<p id="intro"></p>
+<div class="glass" id="game" style="text-align:center;margin:0 0 14px">
+<h2 id="gT"></h2><p id="gQ"></p>
+<svg id="bulb" viewBox="0 0 100 130" style="width:130px;margin:auto;background:none;border:0;box-shadow:none;backdrop-filter:none" aria-hidden="true"><path id="glassB" d="M50 8C29 8 15 23 15 42c0 13 8 21 14 29 4 5 5 10 5 15h32c0-5 1-10 5-15 6-8 14-16 14-29C85 23 71 8 50 8Z" stroke="currentColor" stroke-width="3"/><path d="M38 86L42 55l8 10 8-10 4 31M36 96h28M38 106h24M43 117h14" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg>
+<div id="gS" style="display:flex;gap:10px;justify-content:center;margin:8px"></div>
+<p id="gM" aria-live="polite"></p><button id="gN" aria-pressed="true"></button>
+</div>
+<nav id="nav"></nav>
+<nav id="count"><button data-n="2">2 inputs</button><button data-n="3">3 inputs</button></nav>
+<div class="row">
+<svg viewBox="0 0 360 200" aria-label="Logic circuit">
+<path id="wa" class="w"/><path id="wb" class="w"/><path id="wc" class="w"/><path id="wo" class="w" d="M230 100H298"/>
+<path id="shape" fill="rgba(255,255,255,.75)" stroke="#14163a" stroke-width="3"/>
+<path id="extra" fill="none" stroke="currentColor" stroke-width="3"/>
+<circle id="bubble" r="8" fill="rgba(255,255,255,.75)" stroke="#14163a" stroke-width="3" cx="222" cy="100"/>
+<text id="name" x="168" y="106" text-anchor="middle" font-weight="700" fill="#14163a"></text>
+<g id="a" role="button" tabindex="0"></g><g id="b" role="button" tabindex="0"></g><g id="c" role="button" tabindex="0"></g>
+<circle id="led" cx="316" cy="100" r="22" stroke="currentColor" stroke-width="2"/>
+<text id="out" x="316" y="148" text-anchor="middle" fill="currentColor" font-weight="700"></text>
+</svg>
+<div class="glass"><h2 id="ttH"></h2><table id="tt"></table></div>
+</div>
+<div class="glass"><b id="expr"></b><br><span id="info"></span><br><span id="status" aria-live="polite"></span></div>
+<div class="glass"><h2 id="tipsH"></h2><ul id="tips"></ul></div>
+</main>
+<footer>
+<p>Learn ICT Hub • LMS by Gimhan Bhashitha<br>©2027. All rights reserved.</p>
+<p><b>Contact Developer:</b> <a href="mailto:gimhanbhashitha77@gmail.com">gimhanbhashitha77@gmail.com</a><br>
+<a href="https://t.me/gimhanbhashitha" target="_blank" rel="noopener noreferrer">t.me/gimhanbhashitha</a></p>
+</footer>
+
+<script>
+const G={
+AND:[x=>+x.every(Boolean),'Y = A · B','The output is 1 only when all inputs are 1.'],
+OR:[x=>+x.some(Boolean),'Y = A + B','The output is 1 when at least one input is 1.'],
+NOT:[x=>1-x[0],'Y = A̅','Inverts the input.'],
+NAND:[x=>+!x.every(Boolean),'Y = (A · B)̅','The opposite of AND: 0 only when all inputs are 1.'],
+NOR:[x=>+!x.some(Boolean),'Y = (A + B)̅','The opposite of OR: 1 only when all inputs are 0.'],
+XOR:[x=>x.reduce((p,q)=>p^q),'Y = A ⊕ B','The output is 1 when an odd number of inputs are 1.'],
+XNOR:[x=>1-x.reduce((p,q)=>p^q),'Y = (A ⊕ B)̅','The output is 1 when an even number of inputs are 1 (including none).']};
+const T={"en": {"back": "← Back to home", "intro": "Pick a gate, then tap the input switches to see the output change.", "n": " inputs", "on": "💡 The LED is on.", "off": "The LED is off.", "tipsH": "Tips", "ttH": "Truth table", "tips": ["AND: a single 0 makes the output 0.", "OR: a single 1 makes the output 1.", "NAND and NOR are the opposites of AND and OR. Either one alone can build every other gate.", "XOR gives 1 when an odd number of inputs are 1; XNOR is its opposite.", "With n inputs, a truth table has 2ⁿ rows."], "info": {}}, "si": {"back": "← මුල් පිටුවට", "intro": "Gate එකක් තෝරා, input switch තට්ටු කර output එක වෙනස් වන හැටි බලන්න.", "n": " inputs", "on": "💡 LED එක දැල්වී ඇත.", "off": "LED එක නිවී ඇත.", "tipsH": "Tips (ඉඟි)", "ttH": "සත්‍යතා වගුව", "tips": ["AND: එක input එකක් හෝ 0 නම් output එක 0 වේ.", "OR: එක input එකක් හෝ 1 නම් output එක 1 වේ.", "NAND සහ NOR යනු AND සහ OR හි ප්‍රතිවිරුද්ධයි. ඒවායින් ඕනෑම එකක් පමණක් යොදා අනෙක් සියලු gates සෑදිය හැක.", "1 වන inputs ගණන ඔත්තේ නම් XOR output එක 1 වේ. XNOR එහි ප්‍රතිවිරුද්ධයයි.", "Inputs n ගණනක් ඇති විට සත්‍යතා වගුවේ පේළි 2ⁿ ඇත."], "info": {"AND": "සියලු inputs 1 නම් පමණක් output එක 1 වේ.", "OR": "අවම වශයෙන් එක input එකක් 1 නම් output එක 1 වේ.", "NOT": "Input එකේ අගය ප්‍රතිවිරුද්ධ කරයි.", "NAND": "AND හි ප්‍රතිවිරුද්ධයයි: සියලු inputs 1 නම් පමණක් 0 වේ.", "NOR": "OR හි ප්‍රතිවිරුද්ධයයි: සියලු inputs 0 නම් පමණක් 1 වේ.", "XOR": "1 වන inputs ගණන ඔත්තේ නම් output එක 1 වේ.", "XNOR": "1 වන inputs ගණන ඉරට්ටේ නම් (0 ද ඇතුළුව) output එක 1 වේ."}}};
+let lang='en';
+try{lang=localStorage.getItem('logic_lab_lang')||(JSON.parse(localStorage.getItem('al_ict_study_hub_state_v2'))||{}).lang||'en'}catch(e){}
+const $=id=>document.getElementById(id);
+let gate='AND',v={a:0,b:0,c:0},n=2;
+for(const e of $('count').children)e.onclick=()=>{n=+e.dataset.n;draw()};
+for(const n in G){const e=document.createElement('button');e.textContent=n;e.onclick=()=>{gate=n;draw()};$('nav').append(e)}
+for(const k of['a','b','c']){const t=()=>{v[k]^=1;draw()};$(k).onclick=t;$(k).onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();t()}}}
+function draw(){
+const one=gate==='NOT',f=G[gate][0],or=/OR/.test(gate),keys=one?['a']:['a','b','c'].slice(0,n),y=f(keys.map(k=>v[k]));
+[...$('nav').children].forEach(e=>e.setAttribute('aria-pressed',e.textContent===gate));
+$('count').style.display=one?'none':'';
+[...$('count').children].forEach(e=>e.setAttribute('aria-pressed',+e.dataset.n===n));
+for(const k of['a','b','c']){
+const i=keys.indexOf(k),show=i>=0,h=keys.length===3?30:44,cy=one?100:keys.length===3?[62,100,138][i]:[65,135][i];
+$(k).style.display=$('w'+k).style.display=show?'':'none';
+if(!show)continue;
+$(k).innerHTML=`<rect x="16" y="${cy-h/2}" width="58" height="${h}" rx="10" fill="${v[k]?'#ff9f1c':'rgba(255,255,255,.75)'}"/><text x="45" y="${cy+6}" text-anchor="middle" font-weight="700" fill="#14163a">${k.toUpperCase()} = ${v[k]}</text>`;
+$(k).setAttribute('aria-label',k.toUpperCase()+' = '+v[k]);
+$('w'+k).setAttribute('d',`M74 ${cy}H${or?140:125}`);
+$('w'+k).classList.toggle('on',!!v[k])}
+$('shape').setAttribute('d',one?'M125 55L214 100L125 145Z':or?'M120 45Q185 45 214 100Q185 155 120 155Q150 100 120 45Z':'M120 45H159C232 45 232 155 159 155H120Z');
+$('extra').setAttribute('d',/X/.test(gate)?'M108 45Q138 100 108 155':'');
+$('bubble').style.display=/^N|XN/.test(gate)?'':'none';
+$('name').textContent=one?'':gate;
+$('name').setAttribute('x',or?167:160);
+$('wo').setAttribute('d',`M${one?214:214} 100H298`);
+$('wo').classList.toggle('on',!!y);
+$('led').setAttribute('fill',y?'#ff9f1c':'rgba(255,255,255,.2)');
+$('out').textContent='Y = '+y;
+$('expr').textContent=gate+':  '+(keys.length===3?G[gate][1].replace(/B/,m=>m+' '+(G[gate][1].match(/[·+⊕]/)[0])+' C'):G[gate][1]);
+const L=T[lang]||T.en;document.documentElement.lang=lang;
+$('info').textContent=L.info[gate]||G[gate][2];
+for(const i of['intro','tipsH','ttH'])$(i).textContent=L[i];
+if($('back'))$('back').textContent=L.back;
+$('tips').innerHTML=L.tips.map(x=>'<li>'+x+'</li>').join('');
+[...$('langs').children].forEach(e=>e.setAttribute('aria-pressed',e.dataset.l===lang));
+$('status').textContent=y?L.on:L.off;
+const m=keys.length,rows=[...Array(2**m).keys()].map(i=>keys.map((_,j)=>i>>(m-1-j)&1));
+$('tt').innerHTML='<tr>'+keys.map(k=>`<th>${k.toUpperCase()}</th>`).join('')+'<th>Y</th></tr>'+rows.map(r=>`<tr class="${r.every((x,j)=>x===v[keys[j]])?'now':''}">${r.map(x=>`<td>${x}</td>`).join('')}<td>${f(r)}</td></tr>`).join('')}
+for(const e of $('langs').children)e.onclick=()=>{lang=e.dataset.l;try{localStorage.setItem('logic_lab_lang',lang)}catch(x){}draw()};
+draw();
+</script>
+<script>
+const LV=[['AND',[0,0]],['OR',[0,0]],['NOT',[1]],['NAND',[1,1]],['NOR',[1,0]],['XOR',[0,0]],['XNOR',[1,0]],['AND',[0,0,0]]];
+const GT={en:{t:'Light the bulb!',q:'Flip the switches so this gate outputs 1:',win:'Well done! The bulb is lit 🎉',no:'The bulb is still off.',next:'Next level',again:'Play again',lv:'Level'},
+si:{t:'බල්බ් එක පත්තු කරන්න!',q:'මේ gate එකේ output එක 1 වන ලෙස switch දමන්න:',win:'හරිම හොඳයි! බල්බ් එක පත්තු වුණා 🎉',no:'බල්බ් එක තවම නිවිලා.',next:'ඊළඟ level එක',again:'නැවත සෙල්ලම් කරන්න',lv:'Level'}};
+let level=0,sw=LV[0][1].slice();
+function game(){
+const L=GT[lang]||GT.en,[g,,]=LV[level],y=G[g][0](sw);
+$('gT').textContent=L.t;
+$('gQ').textContent=L.lv+' '+(level+1)+'/'+LV.length+': '+g+'. '+L.q;
+$('gS').innerHTML='';
+sw.forEach((x,i)=>{const b=document.createElement('button');b.textContent='ABC'[i]+' = '+x;b.setAttribute('aria-pressed',!!x);b.style.borderColor='var(--edge)';if(x)b.style.cssText='background:var(--on);color:#14163a';b.onclick=()=>{sw[i]^=1;game();$('gS').children[i].focus()};$('gS').append(b)});
+$('glassB').setAttribute('fill',y?'#ffd23f':'transparent');
+$('bulb').style.filter=y?'drop-shadow(0 0 22px #ffc233)':'none';
+$('gM').textContent=y?L.win:L.no;
+$('gN').style.display=y?'':'none';
+$('gN').textContent=level===LV.length-1?L.again:L.next}
+$('gN').onclick=()=>{level=(level+1)%LV.length;sw=LV[level][1].slice();game()};
+for(const e of $('langs').children)e.addEventListener('click',game);
+game();
+</script>
+</body>
+</html>

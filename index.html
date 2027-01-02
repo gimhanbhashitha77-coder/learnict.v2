@@ -4,10 +4,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Learn ICT Hub — LMS by Gimhan Bhashitha</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 40 40%27 fill=%27none%27%3E%3Cdefs%3E%3ClinearGradient id=%27fg%27 x1=%270%27 y1=%270%27 x2=%2740%27 y2=%2740%27 gradientUnits=%27userSpaceOnUse%27%3E%3Cstop offset=%270%25%27 stop-color=%27%230ea5e9%27/%3E%3Cstop offset=%2755%25%27 stop-color=%27%234f46e5%27/%3E%3Cstop offset=%27100%25%27 stop-color=%27%2310b981%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width=%2740%27 height=%2740%27 rx=%2711%27 fill=%27url(%23fg)%27/%3E%3Cpath d=%27M20 13.5C17.5 11.8 13.8 11.4 10.5 12.2C9.8 12.4 9.5 13 9.5 13.7V26.8C9.5 27.6 10.2 28.2 11 28C14.1 27.2 17.6 27.6 20 29.2C22.4 27.6 25.9 27.2 29 28C29.8 28.2 30.5 27.6 30.5 26.8V13.7C30.5 13 30.2 12.4 29.5 12.2C26.2 11.4 22.5 11.8 20 13.5Z%27 stroke=%27white%27 stroke-width=%272.2%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27 fill=%27white%27 fill-opacity=%270.14%27/%3E%3Cpath d=%27M20 13.5V29.2%27 stroke=%27%23a7f3d0%27 stroke-width=%272%27 stroke-linecap=%27round%27/%3E%3C/svg%3E">
-  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
-  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+  <script src="js/vendor/lucide.min.js"></script>
+  <script src="js/vendor/pdf.min.js"></script>
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/tailwind.css">
 </head>
 <body class="min-h-screen flex flex-col">
 
@@ -51,7 +51,6 @@
             </div>
             <div>
               <div class="font-bold t-primary leading-tight text-base sm:text-lg tracking-tight">Learn ICT Hub</div>
-              <div id="headerGreetingSub" class="text-[11px] t-muted hidden sm:block">LMS by Gimhan Bhashitha</div>
             </div>
           </button>
         </div>
@@ -134,7 +133,6 @@
           </div>
           <div>
             <div class="font-bold t-primary text-sm">Learn ICT Hub</div>
-            <div class="text-[11px] t-muted">LMS by Gimhan Bhashitha</div>
           </div>
         </div>
         <button id="closeMobileDrawerBtn" type="button" class="p-1.5 rounded-full t-muted hover:t-primary hover:bg-sky-500/10" aria-label="Close menu">
@@ -194,6 +192,7 @@
 
     <!-- DASHBOARD SECTION -->
     <section id="section-home" class="space-y-6">
+
       <!-- Hero Banner -->
       <div class="relative rounded-3xl overflow-hidden glass-panel scroll-reveal is-visible" style="">
         <img src="assets/images/img-01.jpg" alt="A/L ICT Study Workspace" class="hero-img absolute inset-0 w-full h-full object-cover">
@@ -278,8 +277,18 @@
         </div>
       </div>
 
-      <!-- 5 Category Cards with Matching Liquid Glass Images -->
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 scroll-reveal is-visible" style="">
+      <!-- Nova AI (coming soon) -->
+      <div id="novaAiBanner" class="glass-card rounded-3xl overflow-hidden flex flex-col sm:flex-row items-center">
+        <img src="assets/images/nova-ai.jpg" alt="Nova AI" class="w-full object-cover" style="max-width:240px;aspect-ratio:1">
+        <div class="p-5 text-center" style="flex:1">
+          <span class="px-2.5 py-1 rounded-full bg-amber-500/85 text-white text-[11px] font-bold">Coming Soon</span>
+          <h2 class="font-bold t-primary text-xl mt-3">Nova AI</h2>
+          <p class="text-sm t-secondary mt-1">Your smart study partner for A/L ICT.</p>
+        </div>
+      </div>
+
+      <!-- 6 Category Cards with Matching Liquid Glass Images -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 scroll-reveal is-visible" style="">
         <!-- Category 1: Past Papers -->
         <button id="catPastPapersBtn" type="button" class="glass-card rounded-3xl overflow-hidden text-left group flex flex-col scroll-reveal is-visible" style="">
           <div class="relative h-40 w-full overflow-hidden">
@@ -293,7 +302,7 @@
                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="file-text" class="lucide lucide-file-text w-4 h-4 t-accent"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg>
                 <h3 class="font-bold t-primary text-base group-hover:t-accent transition">Past Papers</h3>
               </div>
-              <p class="text-xs t-muted mt-1">Upload PDFs, images &amp; organize your A/L exam papers.</p>
+              <p class="text-xs t-muted mt-1">Browse A/L past papers by year and medium.</p>
             </div>
             <div class="mt-3 text-xs font-semibold t-accent flex items-center gap-1">Open Archive →</div>
           </div>
@@ -374,6 +383,30 @@
             <div class="mt-3 text-xs font-semibold text-amber-500 flex items-center gap-1">View Notes →</div>
           </div>
         </button>
+
+        <!-- Category 6: Logic Gate Lab -->
+        <a id="catLogicLabBtn" href="logic-gate-lab.html" class="glass-card rounded-3xl overflow-hidden text-left group flex flex-col">
+          <div class="h-40 w-full overflow-hidden"><img src="assets/images/logic-gate-lab.jpg" alt="Logic Gate Lab" class="w-full h-full object-cover group-hover:scale-105 transition duration-300"></div>
+          <div class="p-4 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-bold t-primary text-base group-hover:t-accent transition">Logic Gate Lab</h3>
+              <p class="text-xs t-muted mt-1">Try logic gates and see their truth tables.</p>
+            </div>
+            <div class="mt-3 text-xs font-semibold text-emerald-500">Open Lab →</div>
+          </div>
+        </a>
+
+        <!-- Category 7: Converter -->
+        <button id="catConverterBtn" type="button" onclick="switchTab('convert');scrollTo(0,0)" class="glass-card rounded-3xl overflow-hidden text-left group flex flex-col">
+          <div class="h-40 w-full overflow-hidden" style="background:#101a3a"><img src="assets/images/base-calculator.jpg" alt="Base calculator" class="w-full h-full object-contain group-hover:scale-105 transition duration-300"></div>
+          <div class="p-4 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-bold t-primary text-base group-hover:t-accent transition">Number Converter</h3>
+              <p class="text-xs t-muted mt-1">Convert between binary, octal, decimal and hex.</p>
+            </div>
+            <div class="mt-3 text-xs font-semibold text-emerald-500">Open Converter →</div>
+          </div>
+        </button>
       </div>
 
       <!-- Saved Files & Notes in Dashboard -->
@@ -394,12 +427,27 @@
       </div>
     </section>
 
+    <!-- CONVERTER SECTION -->
+    <section id="section-convert" class="space-y-5 hidden">
+      <div class="glass-card rounded-3xl p-5 space-y-3" style="max-width:520px;margin:auto">
+        <button type="button" onclick="switchTab('home')" class="text-xs font-semibold t-accent">← Back to Dashboard</button>
+        <h2 class="text-xl font-bold t-primary">Number Converter</h2>
+        <p class="text-xs t-secondary">Type in any box and the others update. සංඛ්‍යාවක් ඕනෑම කොටුවක type කරන්න.</p>
+        <label class="block text-xs font-semibold t-secondary">Decimal (10)<input data-base="10" autocomplete="off" spellcheck="false" class="block w-full mt-1 px-3 py-2 rounded-2xl text-base" style="background:#fff;color:#14163a;border:1px solid #94a3b8"></label>
+        <label class="block text-xs font-semibold t-secondary">Binary (2)<input data-base="2" autocomplete="off" spellcheck="false" class="block w-full mt-1 px-3 py-2 rounded-2xl text-base" style="background:#fff;color:#14163a;border:1px solid #94a3b8"></label>
+        <label class="block text-xs font-semibold t-secondary">Octal (8)<input data-base="8" autocomplete="off" spellcheck="false" class="block w-full mt-1 px-3 py-2 rounded-2xl text-base" style="background:#fff;color:#14163a;border:1px solid #94a3b8"></label>
+        <label class="block text-xs font-semibold t-secondary">Hexadecimal (16)<input data-base="16" autocomplete="off" spellcheck="false" class="block w-full mt-1 px-3 py-2 rounded-2xl text-base" style="background:#fff;color:#14163a;border:1px solid #94a3b8"></label>
+        <p id="convMsg" class="text-xs text-rose-500" aria-live="polite"></p>
+        <button id="convClear" type="button" class="px-4 py-2 rounded-full liquid-btn text-sm font-semibold">Clear</button>
+      </div>
+    </section>
+
     <!-- PAST PAPERS SECTION -->
     <section id="section-papers" class="space-y-5 hidden">
       <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 glass-panel papers-theme-panel p-5 rounded-3xl scroll-reveal is-visible" style="">
         <div>
           <h2 class="text-xl font-bold t-primary">A/L ICT Past Papers Archive</h2>
-          <p class="text-xs sm:text-sm t-secondary">Filter by year or medium. Open past paper PDFs or upload your own PDFs &amp; images.</p>
+          <p class="text-xs sm:text-sm t-secondary">Filter by year or medium. Open past paper PDFs.</p>
         </div>
         <div class="flex items-center gap-2 shrink-0">
           <button id="openAddPaperModalBtn" type="button" class="px-4 py-2 rounded-full papers-theme-btn text-sm font-semibold flex items-center gap-1.5">
@@ -447,7 +495,7 @@
       <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 glass-panel maps-theme-panel p-5 rounded-3xl scroll-reveal is-visible" style="">
         <div>
           <h2 class="text-xl font-bold t-primary">A/L ICT Lesson Maps</h2>
-          <p class="text-xs sm:text-sm t-secondary">Filter by unit. Open lesson map PDFs or add your own topic maps.</p>
+          <p class="text-xs sm:text-sm t-secondary">Filter by unit. Open lesson map PDFs.</p>
         </div>
         <div class="flex items-center gap-2 shrink-0">
           <button id="openAddMapModalBtn" type="button" class="px-4 py-2 rounded-full maps-theme-btn text-sm font-semibold flex items-center gap-1.5">
@@ -512,8 +560,8 @@
     <section id="section-notes" class="space-y-5 hidden">
       <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 glass-panel notes-theme-panel p-5 rounded-3xl scroll-reveal is-visible" style="">
         <div>
-          <h2 class="text-xl font-bold t-primary">A/L ICT Short Notes &amp; Uploads</h2>
-          <p class="text-xs sm:text-sm t-secondary">Revision sheets with formulas &amp; code, plus upload your own PDF files, images, and text notes.</p>
+          <h2 class="text-xl font-bold t-primary">A/L ICT Short Notes</h2>
+          <p class="text-xs sm:text-sm t-secondary">Revision sheets with formulas &amp; code.</p>
         </div>
         <div class="flex items-center gap-2 shrink-0">
           <button id="filterBookmarkedNotesBtn" type="button" class="px-3.5 py-2 rounded-full liquid-btn-ghost text-sm font-semibold flex items-center gap-1.5">
@@ -1009,4 +1057,5 @@ Karnaugh Maps" class="liquid-input w-full px-3.5 py-2 text-sm rounded-2xl"></tex
 
   <script src="js/app.js"></script>
 
+<script src="js/converter.js"></script>
 </body></html>
