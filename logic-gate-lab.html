@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Logic Gate Lab</title>
 <meta name="claude:search" content="An interactive logic gate lab with a liquid glass look. Flip two or three inputs, watch the wires and LED light up, and read the truth table for AND, OR, NOT, NAND, NOR, XOR and XNOR gates.">
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600&family=Noto+Sans+Sinhala:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600&family=Noto+Sans+Sinhala:wght@400;600&display=swap">
 <style>
 :root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light;--bg:#dfe8ff;--ink:#14163a;--glass:rgba(255,255,255,.35);--edge:rgba(255,255,255,.8);--wire:rgba(20,22,58,.3);--on:#ff9f1c;--b1:#5ee7df;--b2:#b490ff;--b3:#ff8fc7}
 @media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0b0c24;--ink:#f1f2ff;--glass:rgba(255,255,255,.08);--edge:rgba(255,255,255,.28);--wire:rgba(255,255,255,.28);--b1:#136f78;--b2:#4b2e9e;--b3:#8c2a64}}
@@ -36,6 +36,7 @@ body{background:#e9f1ea}
 :root[data-theme="dark"] body{background:#16232b}
 footer{max-width:920px;margin:16px auto 0;padding:16px;border-top:1px solid var(--wire);text-align:center;font-size:.85rem;overflow-wrap:anywhere}
 footer a{color:inherit}
+@media(max-width:900px),(pointer:coarse){*{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}body{background-attachment:scroll}}
 </style>
 </head>
 <body>

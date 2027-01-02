@@ -1,0 +1,20 @@
+/* Phone layout and performance */
+@media (max-width:640px){
+  .theme-pill span{display:none}
+  .theme-pill,.lang-pill{padding-left:.55rem!important;padding-right:.55rem!important}
+  header .h-16{gap:.35rem!important}
+  #brandHomeBtn{min-width:0}
+  #brandHomeBtn div{font-size:.85rem;line-height:1.15}
+  img{max-width:100%}
+  #novaAiBanner img{margin:0 auto}
+  input,select,textarea{font-size:16px!important}
+}
+@media (max-width:420px){ #brandHomeBtn>div:first-child{display:none} }
+/* Blur, moving backgrounds and transitions are the main cause of lag on phones */
+@media (max-width:900px),(pointer:coarse),(prefers-reduced-motion:reduce){
+  *,*::before,*::after{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+  .liquid-bg .orb{display:none!important}
+  .scroll-reveal{opacity:1!important;transform:none!important;filter:none!important;transition:none!important}
+  header.glass-bar,#mobileDrawer,[id$="Drawer"]>aside,[id$="Modal"]>div{background-color:#111c3d!important}
+  body.theme-light header.glass-bar,body.theme-light #mobileDrawer,body.theme-light [id$="Drawer"]>aside,body.theme-light [id$="Modal"]>div{background-color:#f8fafc!important}
+}
